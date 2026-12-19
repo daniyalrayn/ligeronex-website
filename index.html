@@ -1,81 +1,250 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ligeronex builds practical AI products designed to bring clarity, intelligence and new possibilities to modern organisations. Something new is taking shape — launching 18 December 2026." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>LigeroNex | HiveConnect: helping people find their people</title>
+  <meta name="description" content="LigeroNex introduces HiveConnect, from Hive Intelligence: a private networking space inside your organisation. Meet colleagues worth knowing, find someone who can help, learn from people who have done it, and belong to more than your own team. Contact LigeroNex for a guided demo." />
   <meta name="theme-color" content="#03142e" />
-  <title>Ligeronex | Light. Intelligence. Beyond.</title>
+  <link rel="canonical" href="https://www.ligeronex.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LigeroNex" />
+  <meta property="og:url" content="https://www.ligeronex.com/" />
+  <meta property="og:title" content="Introducing HiveConnect from LigeroNex" />
+  <meta property="og:description" content="Helping people find their people. A private networking space inside your organisation. Request a guided demo from LigeroNex." />
+  <meta property="og:image" content="https://www.ligeronex.com/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="assets/ligeronex-icon.png" />
   <link rel="apple-touch-icon" href="assets/ligeronex-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="v4.css" />
-  <link rel="stylesheet" href="faq.css" />
+  <link rel="preload" href="assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Ligeronex home">
-        <img class="brand-icon" src="assets/ligeronex-logo.jpg" alt="Ligeronex logo" />
-        <span class="brand-word"></span>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="LigeroNex home">
+        <img src="assets/ligeronex-logo.jpg" alt="" width="40" height="40" />
+        <span class="brand-word"><span class="ligero">LIGERO</span><span class="nex">NEX</span></span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a class="active" href="#top">Home</a><a href="#vision">Our Vision</a><a href="#about">About Us</a><a href="#launch">Launch</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr">Menu</span><i></i><i></i><i></i></button>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="#hiveconnect">HiveConnect</a>
+        <a href="#how">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#company">Company</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary btn-sm" href="#demo">Request a demo</a>
       </nav>
-      <a class="button button-primary" href="#launch">18 Dec 2026</a>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div><div class="network-lines" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal"><div class="eyebrow">A NEW CHAPTER IN PRACTICAL AI</div><h1>Something intelligent is taking shape.</h1><p>Ligeronex is building a new generation of practical AI products designed to bring clarity to complexity, intelligence to everyday work and new possibilities to the organisations of tomorrow.</p><div class="hero-actions"><a class="button button-primary" href="#vision">Discover Ligeronex <span>→</span></a><a class="button button-outline" href="#launch">18 December 2026</a></div><div class="trust-row"><div><span class="trust-icon">✦</span><span>Practical AI</span></div><div><span class="trust-icon">◇</span><span>Human-Centred</span></div><div><span class="trust-icon">→</span><span>Built for What’s Next</span></div></div></div>
-        <div class="hero-visual reveal reveal-delay"><div class="hero-image-frame"><div class="image-glow"></div><img src="assets/ligeronex-hero.jpg" alt="Ligeronex brand mark" /></div><div class="floating-chip chip-one">Light. Intelligence.</div><div class="floating-chip chip-two">Beyond what’s expected</div><div class="floating-orb"></div></div>
+  <main id="main">
+    <!-- 1. Launch hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"><div class="hex"></div><div class="glow g1"></div><div class="glow g2"></div></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="launch-chip"><img src="assets/hiveconnect/hiveconnect-icon.svg" alt="" width="28" height="28" /><span><b>New</b> · HiveConnect, from Hive Intelligence</span></p>
+          <h1 id="hero-title">Helping people find their <span class="hl">people.</span></h1>
+          <p class="lead">Introducing <strong>HiveConnect</strong>: a private networking space inside your organisation. Meet colleagues worth knowing, find someone who can help, learn from people who have done it, and belong to more than your own team.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#demo">Request a demo</a>
+            <a class="btn btn-ghost" href="#how">See how it works <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-note"><span class="dot" aria-hidden="true"></span>Just launched. HiveConnect is shown by LigeroNex in a guided demo.</p>
+        </div>
+        <div class="hero-visual">
+          <figure class="frame frame-tilt">
+            <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>HiveConnect</span></div>
+            <img src="assets/hiveconnect/home.webp" width="1800" height="1092" alt="The HiveConnect home screen: suggestions to meet, people who can help, mentors with time, and communities, with fictional colleagues." />
+          </figure>
+          <div class="float f-meet" aria-hidden="true"><b>Meet</b><span>People worth knowing</span></div>
+          <div class="float f-help" aria-hidden="true"><b>Help</b><span>Opted-in experts</span></div>
+          <div class="float f-learn" aria-hidden="true"><b>Learn</b><span>Mentors with time</span></div>
+          <div class="float f-belong" aria-hidden="true"><b>Belong</b><span>Beyond your team</span></div>
+        </div>
       </div>
     </section>
 
-    <section class="launch-spotlight" aria-label="Ligeronex launch date"><div class="container launch-inner reveal"><div class="launch-kicker">THE DATE TO REMEMBER</div><div class="launch-date">18 December 2026</div><p class="launch-sub">The next chapter of Ligeronex will be revealed.</p><div class="launch-countdown" aria-live="polite"><div class="countdown-unit"><span class="countdown-number" id="count-days">--</span><span class="countdown-label">Days</span></div><div class="countdown-unit"><span class="countdown-number" id="count-hours">--</span><span class="countdown-label">Hours</span></div><div class="countdown-unit"><span class="countdown-number" id="count-minutes">--</span><span class="countdown-label">Minutes</span></div><div class="countdown-unit"><span class="countdown-number" id="count-seconds">--</span><span class="countdown-label">Seconds</span></div></div></div></section>
+    <!-- 2. Mission -->
+    <section class="mission" aria-label="Mission">
+      <div class="wrap">
+        <p class="quote">“No one should feel alone in a company full of people.”</p>
+        <p class="quote-by">The HiveConnect mission</p>
+      </div>
+    </section>
 
-    <section class="how" id="about"><div class="container"><div class="section-title centered reveal"><div class="eyebrow">OUR APPROACH</div><h2>Light. Intelligence. Beyond.</h2><p>A simple philosophy for building useful technology.</p></div><div class="steps"><article class="step reveal"><span class="step-number">01</span><div class="step-icon">☼</div><h3>Light</h3><p>Bring clarity to complexity and make the important easier to see.</p></article><div class="step-arrow">→</div><article class="step reveal"><span class="step-number">02</span><div class="step-icon">✦</div><h3>Intelligence</h3><p>Apply AI thoughtfully to turn information into useful insight and action.</p></article><div class="step-arrow">→</div><article class="step reveal"><span class="step-number">03</span><div class="step-icon">◇</div><h3>Human Value</h3><p>Keep people at the centre of the experience and the decision.</p></article><div class="step-arrow">→</div><article class="step reveal"><span class="step-number">04</span><div class="step-icon">◎</div><h3>Practical Products</h3><p>Turn ideas into focused products built around real organisational needs.</p></article><div class="step-arrow">→</div><article class="step reveal"><span class="step-number">05</span><div class="step-icon">→</div><h3>Beyond</h3><p>Keep moving forward and create what organisations will need next.</p></article></div></div></section>
+    <!-- 3. Problem -->
+    <section class="section paper" id="hiveconnect" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Why HiveConnect</p>
+          <h2 id="problem-title">The people you need are already here.</h2>
+          <p>In a growing organisation, the colleague who has solved your problem, could mentor you, or would make a new office feel like home is often one team away. An org chart shows reporting lines, not who can help. HiveConnect makes those people easy to find, on their own terms.</p>
+        </div>
+        <div class="cards three">
+          <article class="card reveal"><span class="card-ic ic-blue" aria-hidden="true">◎</span><h3>Expertise stays hidden</h3><p>Knowledge sits with people, not documents. Without a way to find them, the same questions get solved again and again.</p></article>
+          <article class="card reveal"><span class="card-ic ic-gold" aria-hidden="true">✦</span><h3>New joiners start alone</h3><p>The first weeks decide how quickly someone feels part of a place. Most people only meet their own team.</p></article>
+          <article class="card reveal"><span class="card-ic ic-teal" aria-hidden="true">⬡</span><h3>Networks stop at the team boundary</h3><p>Ideas, careers and belonging grow from connections across teams, offices and time zones, which rarely happen by chance.</p></article>
+        </div>
+      </div>
+    </section>
 
-    <section class="product-band" id="launch"><div class="container product-band-inner reveal"><div><div class="eyebrow">LAUNCHING 18 DECEMBER 2026</div><div class="launch-date-display"><span>Save the date</span>18 December 2026</div><h2>Something new is coming from Ligeronex.</h2><p>We’re working behind the scenes on our next chapter. We’re not revealing the details just yet — but we’re building practical AI products designed to make organisations more connected, capable and ready for what’s next.</p><div class="launch-pill">The reveal is coming</div></div><div class="product-meta"><span>Built around real problems</span><span>Human-centred by design</span><span>Practical AI with purpose</span></div><a class="button button-primary" href="mailto:info@ligeronex.com?subject=Ligeronex%20Launch">Stay Tuned</a></div></section>
+    <!-- 4. Four journeys -->
+    <section class="section" aria-labelledby="journeys-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">One place, four journeys</p>
+          <h2 id="journeys-title">I need a person. Find me the right one.</h2>
+          <p>HiveConnect brings four everyday needs together. People choose what they are open to, and they always decide who to contact.</p>
+        </div>
+        <div class="journeys">
+          <article class="journey j-meet reveal">
+            <div class="j-copy"><span class="tag">Meet</span><h3>People worth knowing</h3><p>Coffee, lunch or a virtual conversation with colleagues who share your interests, suggested and never forced.</p></div>
+            <div class="j-shot"><img src="assets/hiveconnect/meet.webp" width="1800" height="1110" loading="lazy" alt="The Meet screen suggesting colleagues to meet, with fictional people." /></div>
+          </article>
+          <article class="journey j-help reveal">
+            <div class="j-copy"><span class="tag">Help</span><h3>The right expertise, when you need it</h3><p>Only colleagues who have offered to help on a topic appear, so asking never feels like an imposition.</p></div>
+            <div class="j-shot"><img src="assets/hiveconnect/help.webp" width="1800" height="1012" loading="lazy" alt="The Help screen showing colleagues who offered to help on a topic, with fictional people." /></div>
+          </article>
+          <article class="journey j-learn reveal">
+            <div class="j-copy"><span class="tag">Learn</span><h3>Learn from people who have done it</h3><p>Find mentors and specialists with time to share. Mentors choose their topics and how much they can take on.</p></div>
+            <div class="j-shot"><img src="assets/hiveconnect/learn.webp" width="1800" height="1278" loading="lazy" alt="The Learn screen listing mentors by skill, with fictional people." /></div>
+          </article>
+          <article class="journey j-belong reveal">
+            <div class="j-copy"><span class="tag">Belong</span><h3>Find where you fit</h3><p>Communities and circles beyond your immediate team, from new joiners in a city to people who share a craft.</p></div>
+            <div class="j-shot"><img src="assets/hiveconnect/belong.webp" width="1800" height="1132" loading="lazy" alt="The Belong screen showing communities to join, with fictional names." /></div>
+          </article>
+        </div>
+        <p class="fine">Screens show the HiveConnect experience with fictional people and figures.</p>
+      </div>
+    </section>
 
-    <section class="products-suite"><div class="container"><div class="section-title reveal"><div class="eyebrow">WHAT WE’RE BUILDING TOWARDS</div><h2>A portfolio of AI products with one shared purpose.</h2><p>Every product Ligeronex creates will follow the same principle: use technology to make organisations clearer, smarter and more capable — while keeping human judgement at the centre.</p></div><div class="product-cards"><article class="product-card featured reveal"><span class="product-label">01 · PRINCIPLE</span><h3>Useful AI</h3><p>We focus on practical applications that solve meaningful problems and deliver value people can feel.</p></article><article class="product-card reveal"><span class="product-label">02 · PRINCIPLE</span><h3>Connected Intelligence</h3><p>We believe better outcomes happen when the right information, people and ideas can come together more intelligently.</p></article><article class="product-card reveal"><span class="product-label">03 · PRINCIPLE</span><h3>Human by Design</h3><p>AI should amplify people, not obscure them — making work, decisions and experiences more human, not less.</p></article></div></div></section>
+    <!-- 5. How it works -->
+    <section class="section dark" id="how" aria-labelledby="how-title">
+      <div class="hex soft" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Simple for people. In your organisation’s control.</h2>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><span class="n">01</span><h3>Your organisation decides who is in</h3><p>Share your people list and LigeroNex sets everyone up. There are no sign-up pages and no personal accounts.</p></li>
+          <li class="reveal"><span class="n">02</span><h3>Everyone gets a welcome</h3><p>One email explains what HiveConnect is and how to start.</p></li>
+          <li class="reveal"><span class="n">03</span><h3>Sign in with a code, not a password</h3><p>People enter their work email and receive a one-time code. Nothing to remember, reuse or leak.</p></li>
+          <li class="reveal"><span class="n">04</span><h3>People shape their own profile</h3><p>Skills, topics, availability and what they are open to. Name, job title and department come from the organisation.</p></li>
+          <li class="reveal"><span class="n">05</span><h3>Suggestions, then a choice</h3><p>HiveConnect suggests colleagues from the skills, topics and availability people choose to share. People decide who to contact.</p></li>
+        </ol>
+      </div>
+    </section>
 
-    <section class="matching"><div class="container matching-grid"><div class="matching-copy reveal"><div class="eyebrow">AHEAD OF THE LAUNCH</div><h2>We’re keeping the details under wraps. The direction is clear.</h2><p>Ligeronex is creating products for organisations that want to move beyond fragmented information, repetitive processes and disconnected experiences. The specifics will be revealed closer to launch.</p><div class="criteria-grid"><span>Clarity</span><span>Intelligence</span><span>Connection</span><span>Productivity</span><span>Human experience</span><span>Future readiness</span></div></div><div class="matching-visual reveal reveal-delay"><div class="match-ring ring-a"></div><div class="match-ring ring-b"></div><div class="match-ring ring-c"></div><div class="match-core brand-core"><img src="assets/ligeronex-logo.jpg" alt="Ligeronex logo" /></div><div class="match-node node-a">Light</div><div class="match-node node-b">AI</div><div class="match-node node-c">Beyond</div><div class="match-node node-d">People</div></div></div></section>
+    <!-- 6. Privacy -->
+    <section class="section paper" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap privacy-grid">
+        <div>
+          <p class="eyebrow">Private by design</p>
+          <h2 id="privacy-title">Trust is part of the product.</h2>
+          <p class="sub">A networking space only works if people feel safe in it. HiveConnect gives each person control over how they can be found.</p>
+          <ul class="trust">
+            <li class="reveal"><b>You choose what is discoverable</b><span>Switch Meet, Help, Learn and Belong on or off for yourself.</span></li>
+            <li class="reveal"><b>Only your organisation</b><span>People see colleagues in their own organisation, nobody else.</span></li>
+            <li class="reveal"><b>Block or hide anyone</b><span>Someone you block or hide no longer appears in your suggestions.</span></li>
+            <li class="reveal"><b>No passwords</b><span>Single-use, short-lived codes sent to a work email registered by the organisation.</span></li>
+            <li class="reveal"><b>Photos without hidden data</b><span>Profile photos are re-encoded, with location and other metadata removed.</span></li>
+            <li class="reveal"><b>Your data, your call</b><span>Export your profile, or delete it, at any time.</span></li>
+          </ul>
+        </div>
+        <figure class="frame frame-soft reveal">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>Your profile</span></div>
+          <img src="assets/hiveconnect/profile.webp" width="1800" height="1012" loading="lazy" alt="A HiveConnect profile with topics someone can help with and switches for what they are open to, with a fictional person." />
+        </figure>
+      </div>
+    </section>
 
-    <section class="solutions"><div class="container solutions-grid"><div class="reveal"><div class="eyebrow">FOR ORGANISATIONS</div><h2>Technology should reduce friction — and create momentum.</h2></div><div class="reveal"><p>Ligeronex is being built for organisations looking beyond incremental improvements. Our products are designed to help people find clarity faster, act on better information and unlock new ways of working.</p><div class="solution-pills"><span>Practical AI</span><span>Intelligent workflows</span><span>Better decisions</span><span>Connected experiences</span><span>Human-centred design</span><span>Future-ready products</span></div></div></div></section>
+    <!-- 7. Demo -->
+    <section class="cta" id="demo" aria-labelledby="cta-title">
+      <div class="hex soft" aria-hidden="true"></div>
+      <div class="wrap cta-inner">
+        <img class="cta-icon" src="assets/hiveconnect/hiveconnect-icon.svg" alt="" width="84" height="84" />
+        <p class="eyebrow">See it for yourself</p>
+        <h2 id="cta-title">Want to experience HiveConnect?</h2>
+        <p>HiveConnect is not open for public sign-up. Reach out to LigeroNex and we will walk you through it, using your organisation's needs as the starting point.</p>
+        <div class="actions center">
+          <a class="btn btn-primary" href="mailto:info@ligeronex.com?subject=HiveConnect%20demo%20request">Request a demo</a>
+          <a class="btn btn-ghost" href="mailto:info@ligeronex.com?subject=HiveConnect%20question">Ask a question</a>
+        </div>
+      </div>
+    </section>
 
-    <section class="employees"><div class="container employee-grid"><div class="reveal"><div class="eyebrow">WHY LIGERONEX</div><h2>Built to be useful, not just impressive.</h2><p>There is no shortage of AI technology. We believe the opportunity is to turn it into focused, trustworthy products that genuinely improve how organisations operate and how people experience work.</p></div><div class="employee-list reveal"><div><b>Clarity</b><span>Less friction. Better visibility.</span></div><div><b>Intelligence</b><span>Better context. Better decisions.</span></div><div><b>Connection</b><span>Bring people, information and ideas closer.</span></div><div><b>Progress</b><span>Build for what organisations need next.</span></div></div></div></section>
+    <!-- 8. Company and investors -->
+    <section class="section" id="company" aria-labelledby="company-title">
+      <div class="wrap company-grid">
+        <div class="company-copy">
+          <p class="eyebrow">LigeroNex</p>
+          <h2 id="company-title">Light. Intelligence. Beyond.</h2>
+          <p>LigeroNex builds practical AI products for organisations. <strong>Hive Intelligence</strong> is our organisational intelligence suite, and <strong>HiveConnect</strong> is its first product.</p>
+          <p>We start from a real problem, build a focused product, keep people in control and earn trust with how we handle data. Light brings clarity to complexity, intelligence turns information into action, and beyond is our commitment to keep building what organisations need next.</p>
+          <div class="investor">
+            <h3>For investors and partners</h3>
+            <p>We are building product first and privacy first: a working product, launched with a clear purpose, and evidence before scale. If that resonates, we would like to talk.</p>
+            <a class="btn btn-dark" href="mailto:info@ligeronex.com?subject=LigeroNex%20investor%20conversation">Start a conversation</a>
+          </div>
+        </div>
+        <div class="company-visual reveal">
+          <img src="assets/ligeronex-hero.jpg" width="1440" height="720" loading="lazy" alt="The LigeroNex logo: LIGERONEX, Light. Intelligence. Beyond." />
+          <ul class="principles">
+            <li><b>Light</b><span>Clarity over complexity</span></li>
+            <li><b>Intelligence</b><span>Insight people can act on</span></li>
+            <li><b>Human value</b><span>People stay at the centre</span></li>
+            <li><b>Beyond</b><span>Built for what comes next</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    <section class="impact"><div class="container"><div class="section-title centered reveal"><div class="eyebrow">OUR PROMISE</div><h2>AI with purpose.</h2><p>We’re building a company around the belief that great technology should create practical progress and leave people better equipped to do what matters.</p></div><div class="impact-grid"><article class="impact-card reveal"><span>01</span><h3>Make complexity clearer</h3><p>Bring structure and context to information that is difficult to navigate today.</p></article><article class="impact-card reveal"><span>02</span><h3>Make intelligence useful</h3><p>Translate AI capabilities into products that people can actually use in everyday work.</p></article><article class="impact-card reveal"><span>03</span><h3>Make organisations more capable</h3><p>Help teams move faster, collaborate better and act with greater confidence.</p></article><article class="impact-card reveal"><span>04</span><h3>Make room for what’s next</h3><p>Build a foundation for new ideas, products and possibilities as technology evolves.</p></article></div></div></section>
-
-    <section class="security"><div class="container security-grid"><div class="reveal"><div class="eyebrow">OUR PRINCIPLES</div><h2>Trust is part of the product.</h2><p>As we build, privacy, responsible AI and human control will remain central. We want organisations to adopt intelligent technology with confidence — knowing it is designed around people, purpose and practical value.</p></div><div class="security-points reveal reveal-delay"><div><b>Human-centred</b><span>Technology should strengthen human judgement and experience.</span></div><div><b>Purpose-driven</b><span>We build around real problems rather than chasing technology trends.</span></div><div><b>Privacy-conscious</b><span>Trust and responsible handling of information are fundamental.</span></div><div><b>Built for scale</b><span>Products should be useful today and ready to evolve tomorrow.</span></div></div></div></section>
-
-    <section class="about" id="vision"><div class="container about-grid"><div class="reveal"><div class="eyebrow">LIGERONEX</div><h2>Light. Intelligence. Beyond.</h2></div><div class="reveal"><p>Ligeronex is building practical AI products for the organisations of tomorrow.</p><p><strong>Light</strong> brings clarity to complexity. <strong>Intelligence</strong> turns information into useful insight and action. <strong>Beyond</strong> is our commitment to keep exploring what comes next.</p><p>We’re building quietly today so we can launch something meaningful tomorrow.</p></div></div></section>
-
-    <section class="faq" id="faq"><div class="container faq-shell"><div class="faq-intro reveal"><div class="eyebrow">QUESTIONS WORTH ASKING</div><h2>Before you invest, partner or build with us.</h2><p>We know the obvious questions are only the beginning. Here are the questions we expect from customers, partners, investors and people thinking seriously about what Ligeronex could become.</p><div class="faq-signal"><span class="faq-signal-dot"></span><span>18 December 2026 · Product reveal</span></div><div class="faq-principles"><span>Vision</span><span>Market</span><span>Product</span><span>Trust</span><span>Growth</span></div></div>
-      <div class="faq-list-wrap reveal reveal-delay">
-        <details class="faq-item" open><summary><span>01</span><b>What is Ligeronex?</b><i>+</i></summary><div class="faq-answer"><p>Ligeronex is building practical AI products for organisations that want to make information clearer, work more intelligent and create better human experiences. Our philosophy is simple: <strong>Light. Intelligence. Beyond.</strong></p></div></details>
-        <details class="faq-item"><summary><span>02</span><b>What problem is Ligeronex trying to solve?</b><i>+</i></summary><div class="faq-answer"><p>Organisations have more information and technology than ever, yet people still face fragmented systems, repetitive processes and disconnected experiences. We are focused on turning AI into useful products that reduce that friction.</p></div></details>
-        <details class="faq-item"><summary><span>03</span><b>What exactly are you launching?</b><i>+</i></summary><div class="faq-answer"><p>We are intentionally keeping the product details private ahead of the reveal. What we can share is the direction: practical AI, connected intelligence, human-centred experiences and measurable organisational value. The product portfolio will be revealed on <strong>18 December 2026</strong>.</p></div></details>
-        <details class="faq-item"><summary><span>04</span><b>Who is Ligeronex building for?</b><i>+</i></summary><div class="faq-answer"><p>Our focus is organisations dealing with complex information, workflows and decision-making. We are particularly interested in environments where better intelligence can improve how people work, collaborate and act.</p></div></details>
-        <details class="faq-item"><summary><span>05</span><b>What makes Ligeronex different from another AI company?</b><i>+</i></summary><div class="faq-answer"><p>We are not building AI for the sake of AI. Our approach is product-led and problem-first: start with a meaningful organisational problem, apply the right intelligence, keep humans in control and build something people can actually use.</p></div></details>
-        <details class="faq-item"><summary><span>06</span><b>How will Ligeronex make money?</b><i>+</i></summary><div class="faq-answer"><p>Our commercial model will be designed around the products and organisations we serve, with recurring software economics where appropriate. Pricing and commercial details will be shared as the products move closer to market.</p></div></details>
-        <details class="faq-item"><summary><span>07</span><b>Why is now the right time to build this company?</b><i>+</i></summary><div class="faq-answer"><p>AI capabilities are moving rapidly from experimentation into everyday business workflows. The opportunity is shifting from simply accessing models to designing reliable products around them — with context, governance, usability and measurable outcomes.</p></div></details>
-        <details class="faq-item"><summary><span>08</span><b>How do you think about responsible AI, privacy and security?</b><i>+</i></summary><div class="faq-answer"><p>Trust is part of the product. We are designing around human control, responsible use of AI, privacy-conscious information handling and security from the beginning rather than treating them as features added later.</p></div></details>
-        <details class="faq-item"><summary><span>09</span><b>What is the long-term vision?</b><i>+</i></summary><div class="faq-answer"><p>To build a portfolio of practical AI products that becomes a trusted intelligence layer for modern organisations — helping people see more clearly, decide better and move beyond traditional ways of working.</p></div></details>
-        <details class="faq-item"><summary><span>10</span><b>What evidence will investors be able to evaluate?</b><i>+</i></summary><div class="faq-answer"><p>As we approach launch, we will share the information appropriate to the stage of the company, including product direction, customer problem validation, commercial model, market opportunity and the indicators we use to measure progress.</p></div></details>
-        <details class="faq-item"><summary><span>11</span><b>What is the growth opportunity?</b><i>+</i></summary><div class="faq-answer"><p>We see an opportunity to build beyond a single AI application: a portfolio of focused products that can address recurring organisational needs while sharing a common philosophy, technology foundation and trust model.</p></div></details>
-        <details class="faq-item"><summary><span>12</span><b>Are you looking for customers, partners or investors?</b><i>+</i></summary><div class="faq-answer"><p>Yes — we are interested in thoughtful conversations with organisations, technology partners and investors who understand the opportunity in practical, human-centred AI. If the direction resonates with you, <a href="mailto:info@ligeronex.com?subject=Ligeronex%20Conversation">start a conversation</a>.</p></div></details>
-      </div></div></section>
+    <!-- 9. FAQ -->
+    <section class="section paper" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="eyebrow">Questions</p>
+          <h2 id="faq-title">What people ask us.</h2>
+          <p class="sub">Anything else? Write to <a href="mailto:info@ligeronex.com">info@ligeronex.com</a>.</p>
+        </div>
+        <div class="faq">
+          <details open><summary>What is HiveConnect?</summary><p>A private networking space inside your organisation. It helps people meet colleagues worth knowing, find someone who can help, learn from mentors and specialists, and join communities beyond their own team.</p></details>
+          <details><summary>Who is it for?</summary><p>Organisations where people work across teams, offices or time zones, and where the right person is often hard to find. It is built for employees first, with the organisation deciding who is invited.</p></details>
+          <details><summary>Can I try HiveConnect?</summary><p>HiveConnect is not open for public sign-up. To see it in action, <a href="#demo">request a demo</a> and LigeroNex will walk you through all four journeys.</p></details>
+          <details><summary>How do people sign in?</summary><p>With their work email and a one-time code. Only people their organisation has registered can sign in, and there are no passwords or self sign-up.</p></details>
+          <details><summary>What can colleagues see about me?</summary><p>Your name, job title and department, which come from your organisation, and what you add to your profile. You decide which journeys you appear in, and you can block or hide anyone.</p></details>
+          <details><summary>How does HiveConnect suggest people?</summary><p>From the skills, topics and availability people choose to share on their profiles. Suggestions are a starting point: people always decide who to contact.</p></details>
+          <details><summary>What does it cost?</summary><p>We discuss pricing directly with each organisation. <a href="mailto:info@ligeronex.com?subject=HiveConnect%20pricing">Get in touch</a>.</p></details>
+          <details><summary>Is LigeroNex open to investors and partners?</summary><p>Yes. <a href="mailto:info@ligeronex.com?subject=LigeroNex%20investor%20conversation">Start a conversation</a> with us.</p></details>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-grid"><div><strong>Ligeronex </strong><span>Light. Intelligence. Beyond.</span></div><div><span>Launching 18 December 2026 </span><a href="mailto:info@ligeronex.com">info@ligeronex.com</a></div></div></footer>
-  <script src="script.js"></script>
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <span class="brand-word"><span class="ligero">LIGERO</span><span class="nex">NEX</span></span>
+        <span>Light. Intelligence. Beyond.</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#hiveconnect">HiveConnect</a>
+        <a href="#privacy">Privacy by design</a>
+        <a href="mailto:info@ligeronex.com">info@ligeronex.com</a>
+      </nav>
+      <p class="copy">© <span id="year">2026</span> LigeroNex</p>
+    </div>
+  </footer>
+  <script src="assets/site.js"></script>
 </body>
 </html>
