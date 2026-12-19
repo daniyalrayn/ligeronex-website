@@ -1,81 +1,296 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ligeronex builds practical AI products designed to bring clarity, intelligence and new possibilities to modern organisations. Something new is taking shape — launching 18 December 2026." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>LigeroNex | Light. Intelligence. Beyond.</title>
+  <meta name="description" content="LigeroNex builds practical AI products that bring clarity to complexity, intelligence to everyday work and new possibilities to the organisations of tomorrow. Now launched: HiveConnect, the first product from Hive Intelligence." />
   <meta name="theme-color" content="#03142e" />
-  <title>Ligeronex | Light. Intelligence. Beyond.</title>
-  <link rel="icon" type="image/png" href="assets/ligeronex-icon.png" />
-  <link rel="apple-touch-icon" href="assets/ligeronex-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="v4.css" />
-  <link rel="stylesheet" href="faq.css" />
+  <link rel="canonical" href="https://www.ligeronex.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LigeroNex" />
+  <meta property="og:url" content="https://www.ligeronex.com/" />
+  <meta property="og:title" content="LigeroNex | Light. Intelligence. Beyond." />
+  <meta property="og:description" content="Practical AI products for the organisations of tomorrow. Now launched: HiveConnect, the first product from Hive Intelligence." />
+  <meta property="og:image" content="https://www.ligeronex.com/assets/og-ligeronex.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="/assets/ligeronex-icon.png" />
+  <link rel="apple-touch-icon" href="/assets/ligeronex-icon.png" />
+  <link rel="preload" href="/assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
-<body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Ligeronex home">
-        <img class="brand-icon" src="assets/ligeronex-logo.jpg" alt="Ligeronex logo" />
-        <span class="brand-word"></span>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="LigeroNex home">
+        <img src="/assets/ligeronex-logo.jpg" alt="" width="40" height="40" />
+        <span class="brand-word"><span class="ligero">LIGERO</span><span class="nex">NEX</span></span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a class="active" href="#top">Home</a><a href="#vision">Our Vision</a><a href="#about">About Us</a><a href="#launch">Launch</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr">Menu</span><i></i><i></i><i></i></button>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="#vision">Vision</a>
+        <a href="#about">About us</a>
+        <a href="#products">Products</a>
+        <a href="#investors">Investors</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary btn-sm" href="mailto:info@ligeronex.com?subject=LigeroNex%20conversation">Start a conversation</a>
       </nav>
-      <a class="button button-primary" href="#launch">18 Dec 2026</a>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div><div class="network-lines" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal"><div class="eyebrow">A NEW CHAPTER IN PRACTICAL AI</div><h1>Something intelligent is taking shape.</h1><p>Ligeronex is building a new generation of practical AI products designed to bring clarity to complexity, intelligence to everyday work and new possibilities to the organisations of tomorrow.</p><div class="hero-actions"><a class="button button-primary" href="#vision">Discover Ligeronex <span>→</span></a><a class="button button-outline" href="#launch">18 December 2026</a></div><div class="trust-row"><div><span class="trust-icon">✦</span><span>Practical AI</span></div><div><span class="trust-icon">◇</span><span>Human-Centred</span></div><div><span class="trust-icon">→</span><span>Built for What’s Next</span></div></div></div>
-        <div class="hero-visual reveal reveal-delay"><div class="hero-image-frame"><div class="image-glow"></div><img src="assets/ligeronex-hero.jpg" alt="Ligeronex brand mark" /></div><div class="floating-chip chip-one">Light. Intelligence.</div><div class="floating-chip chip-two">Beyond what’s expected</div><div class="floating-orb"></div></div>
+  <main id="main">
+    <!-- Hero: the company -->
+    <section class="hero hero-company" aria-labelledby="hero-title">
+      <canvas class="net" aria-hidden="true"></canvas>
+      <div class="hero-bg" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div><div class="beam"></div></div>
+      <div class="wrap hero-center">
+        <a class="announce" href="/products/hiveconnect/"><span class="pulse" aria-hidden="true"></span><span><b>Now launched</b> · HiveConnect, the first product from Hive Intelligence</span><span class="arr" aria-hidden="true">→</span></a>
+        <p class="eyebrow light">Practical AI for organisations</p>
+        <h1 id="hero-title" class="mega"><span class="w w1">Light.</span> <span class="w w2">Intelligence.</span> <span class="w w3 hl">Beyond.</span></h1>
+        <p class="lead center">LigeroNex builds practical AI products that bring clarity to complexity, intelligence to everyday work and new possibilities to the organisations of tomorrow.</p>
+        <div class="actions center">
+          <a class="btn btn-primary" href="#products">Explore our products</a>
+          <a class="btn btn-ghost" href="#investors">For investors <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="hero-points" aria-label="What we stand for">
+          <li><span aria-hidden="true">✦</span>Product-led, problem-first</li>
+          <li><span aria-hidden="true">◇</span>Human-centred by design</li>
+          <li><span aria-hidden="true">⬡</span>Privacy-conscious from day one</li>
+        </ul>
+      </div>
+      <a class="scroll-cue" href="#vision" aria-label="Scroll to our vision"><span></span></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Clarity</span><span>Intelligence</span><span>Connection</span><span>Human experience</span><span>Practical AI</span><span>Trust</span><span>Future readiness</span>
+        <span>Clarity</span><span>Intelligence</span><span>Connection</span><span>Human experience</span><span>Practical AI</span><span>Trust</span><span>Future readiness</span>
+      </div>
+    </div>
+
+    <!-- Vision -->
+    <section class="section" id="vision" aria-labelledby="vision-title">
+      <div class="wrap">
+        <p class="eyebrow">Our vision</p>
+        <h2 id="vision-title" class="statement reveal">A trusted intelligence layer for <span class="grad">modern organisations.</span></h2>
+        <p class="statement-sub reveal d1">We are building a portfolio of practical AI products that helps people see more clearly, decide better and move beyond traditional ways of working.</p>
+        <div class="cards three pillars">
+          <article class="card glowcard reveal d1"><span class="num">01</span><h3>Useful AI</h3><p>Practical applications that solve meaningful problems and deliver value people can feel.</p></article>
+          <article class="card glowcard reveal d2"><span class="num">02</span><h3>Connected intelligence</h3><p>Better outcomes happen when the right information, people and ideas come together more intelligently.</p></article>
+          <article class="card glowcard reveal d3"><span class="num">03</span><h3>Human by design</h3><p>AI should amplify people, not obscure them, making work and decisions more human, not less.</p></article>
+        </div>
       </div>
     </section>
 
-    <section class="launch-spotlight" aria-label="Ligeronex launch date"><div class="container launch-inner reveal"><div class="launch-kicker">THE DATE TO REMEMBER</div><div class="launch-date">18 December 2026</div><p class="launch-sub">The next chapter of Ligeronex will be revealed.</p><div class="launch-countdown" aria-live="polite"><div class="countdown-unit"><span class="countdown-number" id="count-days">--</span><span class="countdown-label">Days</span></div><div class="countdown-unit"><span class="countdown-number" id="count-hours">--</span><span class="countdown-label">Hours</span></div><div class="countdown-unit"><span class="countdown-number" id="count-minutes">--</span><span class="countdown-label">Minutes</span></div><div class="countdown-unit"><span class="countdown-number" id="count-seconds">--</span><span class="countdown-label">Seconds</span></div></div></div></section>
+    <!-- Problem, why now, our answer -->
+    <section class="section paper" aria-labelledby="why-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">The opportunity</p>
+          <h2 id="why-title">More information than ever. Less clarity than ever.</h2>
+        </div>
+        <div class="why-grid">
+          <article class="why reveal"><span class="why-k">The problem</span><h3>Fragmented work</h3><p>Organisations have more information and technology than ever, yet people still face fragmented systems, repetitive processes and disconnected experiences.</p></article>
+          <article class="why reveal d1"><span class="why-k">Why now</span><h3>AI is moving into everyday work</h3><p>The opportunity is shifting from accessing models to designing reliable products around them, with context, governance, usability and measurable outcomes.</p></article>
+          <article class="why why-accent reveal d2"><span class="why-k">Our answer</span><h3>Focused products, one foundation</h3><p>We build focused AI products, grouped into intelligence suites that share one philosophy, one technology foundation and one trust model.</p></article>
+        </div>
+      </div>
+    </section>
 
-    <section class="how" id="about"><div class="container"><div class="section-title centered reveal"><div class="eyebrow">OUR APPROACH</div><h2>Light. Intelligence. Beyond.</h2><p>A simple philosophy for building useful technology.</p></div><div class="steps"><article class="step reveal"><span class="step-number">01</span><div class="step-icon">☼</div><h3>Light</h3><p>Bring clarity to complexity and make the important easier to see.</p></article><div class="step-arrow">→</div><article class="step reveal"><span class="step-number">02</span><div class="step-icon">✦</div><h3>Intelligence</h3><p>Apply AI thoughtfully to turn information into useful insight and action.</p></article><div class="step-arrow">→</div><article class="step reveal"><span class="step-number">03</span><div class="step-icon">◇</div><h3>Human Value</h3><p>Keep people at the centre of the experience and the decision.</p></article><div class="step-arrow">→</div><article class="step reveal"><span class="step-number">04</span><div class="step-icon">◎</div><h3>Practical Products</h3><p>Turn ideas into focused products built around real organisational needs.</p></article><div class="step-arrow">→</div><article class="step reveal"><span class="step-number">05</span><div class="step-icon">→</div><h3>Beyond</h3><p>Keep moving forward and create what organisations will need next.</p></article></div></div></section>
+    <!-- Approach -->
+    <section class="section dark" aria-labelledby="approach-title">
+      <canvas class="net net-soft" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Our approach</p>
+          <h2 id="approach-title">Light. Intelligence. Beyond.</h2>
+          <p>A simple philosophy for building useful technology.</p>
+        </div>
+        <ol class="path reveal">
+          <li><span class="node">☼</span><h3>Light</h3><p>Bring clarity to complexity and make the important easier to see.</p></li>
+          <li><span class="node">✦</span><h3>Intelligence</h3><p>Apply AI thoughtfully to turn information into insight and action.</p></li>
+          <li><span class="node">◇</span><h3>Human value</h3><p>Keep people at the centre of the experience and the decision.</p></li>
+          <li><span class="node">◎</span><h3>Practical products</h3><p>Turn ideas into focused products built around real organisational needs.</p></li>
+          <li><span class="node">→</span><h3>Beyond</h3><p>Keep moving forward and create what organisations will need next.</p></li>
+        </ol>
+      </div>
+    </section>
 
-    <section class="product-band" id="launch"><div class="container product-band-inner reveal"><div><div class="eyebrow">LAUNCHING 18 DECEMBER 2026</div><div class="launch-date-display"><span>Save the date</span>18 December 2026</div><h2>Something new is coming from Ligeronex.</h2><p>We’re working behind the scenes on our next chapter. We’re not revealing the details just yet — but we’re building practical AI products designed to make organisations more connected, capable and ready for what’s next.</p><div class="launch-pill">The reveal is coming</div></div><div class="product-meta"><span>Built around real problems</span><span>Human-centred by design</span><span>Practical AI with purpose</span></div><a class="button button-primary" href="mailto:info@ligeronex.com?subject=Ligeronex%20Launch">Stay Tuned</a></div></section>
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About us</p>
+          <h2 id="about-title">A product company for practical, human-centred AI.</h2>
+          <p class="sub">We are not building AI for the sake of AI. Our approach is product-led and problem-first: start with a meaningful organisational problem, apply the right intelligence, keep people in control and build something people can actually use.</p>
+          <ul class="how">
+            <li><b>Start from a real problem</b><span>Every product begins with a need organisations already feel.</span></li>
+            <li><b>Apply the right intelligence</b><span>Technology serves the problem, never the other way round.</span></li>
+            <li><b>Keep people in control</b><span>People make the decisions. Our products help them make better ones.</span></li>
+            <li><b>Earn trust with data</b><span>Privacy, security and responsible AI are designed in from the start.</span></li>
+          </ul>
+        </div>
+        <div class="about-visual reveal d1">
+          <img src="/assets/ligeronex-hero.jpg" width="1440" height="720" loading="lazy" alt="The LigeroNex logo with the line Light. Intelligence. Beyond." />
+          <div class="principles">
+            <div><b>Human-centred</b><span>Technology should strengthen human judgement.</span></div>
+            <div><b>Purpose-driven</b><span>Real problems, not technology trends.</span></div>
+            <div><b>Privacy-conscious</b><span>Responsible handling of information is fundamental.</span></div>
+            <div><b>Built for scale</b><span>Useful today and ready to evolve tomorrow.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <section class="products-suite"><div class="container"><div class="section-title reveal"><div class="eyebrow">WHAT WE’RE BUILDING TOWARDS</div><h2>A portfolio of AI products with one shared purpose.</h2><p>Every product Ligeronex creates will follow the same principle: use technology to make organisations clearer, smarter and more capable — while keeping human judgement at the centre.</p></div><div class="product-cards"><article class="product-card featured reveal"><span class="product-label">01 · PRINCIPLE</span><h3>Useful AI</h3><p>We focus on practical applications that solve meaningful problems and deliver value people can feel.</p></article><article class="product-card reveal"><span class="product-label">02 · PRINCIPLE</span><h3>Connected Intelligence</h3><p>We believe better outcomes happen when the right information, people and ideas can come together more intelligently.</p></article><article class="product-card reveal"><span class="product-label">03 · PRINCIPLE</span><h3>Human by Design</h3><p>AI should amplify people, not obscure them — making work, decisions and experiences more human, not less.</p></article></div></div></section>
+    <!-- Products -->
+    <section class="section paper" id="products" aria-labelledby="products-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Our products</p>
+          <h2 id="products-title">A growing portfolio. One shared purpose.</h2>
+          <p>Our products are organised into intelligence suites. Each suite focuses on one part of how organisations work, and every product shares the same foundation and trust model.</p>
+        </div>
 
-    <section class="matching"><div class="container matching-grid"><div class="matching-copy reveal"><div class="eyebrow">AHEAD OF THE LAUNCH</div><h2>We’re keeping the details under wraps. The direction is clear.</h2><p>Ligeronex is creating products for organisations that want to move beyond fragmented information, repetitive processes and disconnected experiences. The specifics will be revealed closer to launch.</p><div class="criteria-grid"><span>Clarity</span><span>Intelligence</span><span>Connection</span><span>Productivity</span><span>Human experience</span><span>Future readiness</span></div></div><div class="matching-visual reveal reveal-delay"><div class="match-ring ring-a"></div><div class="match-ring ring-b"></div><div class="match-ring ring-c"></div><div class="match-core brand-core"><img src="assets/ligeronex-logo.jpg" alt="Ligeronex logo" /></div><div class="match-node node-a">Light</div><div class="match-node node-b">AI</div><div class="match-node node-c">Beyond</div><div class="match-node node-d">People</div></div></div></section>
+        <div class="suite reveal">
+          <div class="suite-head">
+            <div class="suite-mark" aria-hidden="true"><img src="/assets/hiveconnect/hiveconnect-icon.svg" alt="" width="56" height="56" /></div>
+            <div>
+              <p class="suite-k">Intelligence suite</p>
+              <h3 class="suite-name">Hive Intelligence</h3>
+              <p class="suite-desc">Organisational intelligence, as one suite.</p>
+            </div>
+          </div>
 
-    <section class="solutions"><div class="container solutions-grid"><div class="reveal"><div class="eyebrow">FOR ORGANISATIONS</div><h2>Technology should reduce friction — and create momentum.</h2></div><div class="reveal"><p>Ligeronex is being built for organisations looking beyond incremental improvements. Our products are designed to help people find clarity faster, act on better information and unlock new ways of working.</p><div class="solution-pills"><span>Practical AI</span><span>Intelligent workflows</span><span>Better decisions</span><span>Connected experiences</span><span>Human-centred design</span><span>Future-ready products</span></div></div></div></section>
+          <div class="product-grid">
+            <article class="product product-live">
+              <div class="product-copy">
+                <p class="badge-live"><span class="pulse" aria-hidden="true"></span>Now launched</p>
+                <h4>HiveConnect</h4>
+                <p class="tagline">Helping people find their people.</p>
+                <p>A private networking space inside your organisation. Meet colleagues worth knowing, find someone who can help, learn from people who have done it, and belong to more than your own team.</p>
+                <ul class="chips" aria-label="Journeys"><li class="c-meet">Meet</li><li class="c-help">Help</li><li class="c-learn">Learn</li><li class="c-belong">Belong</li></ul>
+                <div class="actions">
+                  <a class="btn btn-primary" href="/products/hiveconnect/">Explore HiveConnect</a>
+                  <a class="btn btn-line" href="mailto:info@ligeronex.com?subject=HiveConnect%20demo%20request">Request a demo</a>
+                </div>
+              </div>
+              <figure class="product-media">
+                <div class="frame frame-video">
+                  <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>HiveConnect</span></div>
+                  <video class="glimpse" muted loop playsinline preload="none" poster="/assets/hiveconnect/hiveconnect-glimpse-poster.jpg" width="1280" height="776" aria-label="A short silent glimpse of HiveConnect: moving between Home, Find people, Meet, Help, Learn, Belong and Profile, with fictional people.">
+                    <source src="/assets/hiveconnect/hiveconnect-glimpse.mp4" type="video/mp4" />
+                  </video>
+                  <button class="vid-toggle" type="button" aria-label="Pause video"><span class="ic-pause" aria-hidden="true"></span></button>
+                </div>
+                <figcaption>A glimpse of HiveConnect. Fictional people and figures.</figcaption>
+              </figure>
+            </article>
 
-    <section class="employees"><div class="container employee-grid"><div class="reveal"><div class="eyebrow">WHY LIGERONEX</div><h2>Built to be useful, not just impressive.</h2><p>There is no shortage of AI technology. We believe the opportunity is to turn it into focused, trustworthy products that genuinely improve how organisations operate and how people experience work.</p></div><div class="employee-list reveal"><div><b>Clarity</b><span>Less friction. Better visibility.</span></div><div><b>Intelligence</b><span>Better context. Better decisions.</span></div><div><b>Connection</b><span>Bring people, information and ideas closer.</span></div><div><b>Progress</b><span>Build for what organisations need next.</span></div></div></div></section>
+            <article class="product product-soon" aria-label="Next from Hive Intelligence, launching soon">
+              <span class="lock" aria-hidden="true"></span>
+              <p class="soon-k">Next from Hive Intelligence</p>
+              <h4>Launching in the coming weeks</h4>
+              <p>New products join the suite one by one.</p>
+            </article>
+          </div>
+        </div>
 
-    <section class="impact"><div class="container"><div class="section-title centered reveal"><div class="eyebrow">OUR PROMISE</div><h2>AI with purpose.</h2><p>We’re building a company around the belief that great technology should create practical progress and leave people better equipped to do what matters.</p></div><div class="impact-grid"><article class="impact-card reveal"><span>01</span><h3>Make complexity clearer</h3><p>Bring structure and context to information that is difficult to navigate today.</p></article><article class="impact-card reveal"><span>02</span><h3>Make intelligence useful</h3><p>Translate AI capabilities into products that people can actually use in everyday work.</p></article><article class="impact-card reveal"><span>03</span><h3>Make organisations more capable</h3><p>Help teams move faster, collaborate better and act with greater confidence.</p></article><article class="impact-card reveal"><span>04</span><h3>Make room for what’s next</h3><p>Build a foundation for new ideas, products and possibilities as technology evolves.</p></article></div></div></section>
+        <div class="more-suites reveal">
+          <span class="lock" aria-hidden="true"></span>
+          <div><b>More products and suites are on the way.</b><span>HiveConnect is our first launch. The next follow in the weeks ahead.</span></div>
+        </div>
+      </div>
+    </section>
 
-    <section class="security"><div class="container security-grid"><div class="reveal"><div class="eyebrow">OUR PRINCIPLES</div><h2>Trust is part of the product.</h2><p>As we build, privacy, responsible AI and human control will remain central. We want organisations to adopt intelligent technology with confidence — knowing it is designed around people, purpose and practical value.</p></div><div class="security-points reveal reveal-delay"><div><b>Human-centred</b><span>Technology should strengthen human judgement and experience.</span></div><div><b>Purpose-driven</b><span>We build around real problems rather than chasing technology trends.</span></div><div><b>Privacy-conscious</b><span>Trust and responsible handling of information are fundamental.</span></div><div><b>Built for scale</b><span>Products should be useful today and ready to evolve tomorrow.</span></div></div></div></section>
+    <!-- Investors -->
+    <section class="section dark investors" id="investors" aria-labelledby="inv-title">
+      <div class="hex soft" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">For investors</p>
+          <h2 id="inv-title">Why LigeroNex.</h2>
+          <p>We see an opportunity to build beyond a single AI application: a portfolio of focused products that address recurring organisational needs.</p>
+        </div>
+        <div class="thesis">
+          <article class="reveal"><span class="t-ic" aria-hidden="true">⬡</span><h3>A portfolio, not a point solution</h3><p>Focused products that share a common philosophy, technology foundation and trust model, so each launch builds on the last.</p></article>
+          <article class="reveal d1"><span class="t-ic" aria-hidden="true">↻</span><h3>Recurring software economics</h3><p>A commercial model designed around the organisations we serve, with recurring software revenue where appropriate.</p></article>
+          <article class="reveal d2"><span class="t-ic" aria-hidden="true">◇</span><h3>Trust as a foundation</h3><p>Human control, responsible AI, privacy-conscious information handling and security from the beginning, not added later.</p></article>
+          <article class="reveal d3"><span class="t-ic" aria-hidden="true">✦</span><h3>Built for this moment</h3><p>AI is moving from experimentation into everyday workflows. The lasting value is in reliable products built around it.</p></article>
+        </div>
+        <div class="stage reveal">
+          <div>
+            <h3>Where we are</h3>
+            <ul class="ticks">
+              <li>First product launched: <b>HiveConnect</b>, from Hive Intelligence</li>
+              <li>Further products launching in the coming weeks</li>
+              <li>Founder-led, product-first, privacy-first</li>
+            </ul>
+          </div>
+          <div>
+            <h3>What we share with investors</h3>
+            <p>Information appropriate to our stage: product direction, customer problem validation, commercial model, market opportunity and the indicators we use to measure progress.</p>
+            <a class="btn btn-primary" href="mailto:info@ligeronex.com?subject=LigeroNex%20investor%20conversation">Start an investor conversation</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <section class="about" id="vision"><div class="container about-grid"><div class="reveal"><div class="eyebrow">LIGERONEX</div><h2>Light. Intelligence. Beyond.</h2></div><div class="reveal"><p>Ligeronex is building practical AI products for the organisations of tomorrow.</p><p><strong>Light</strong> brings clarity to complexity. <strong>Intelligence</strong> turns information into useful insight and action. <strong>Beyond</strong> is our commitment to keep exploring what comes next.</p><p>We’re building quietly today so we can launch something meaningful tomorrow.</p></div></div></section>
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="eyebrow">Questions worth asking</p>
+          <h2 id="faq-title">Before you invest, partner or build with us.</h2>
+          <p class="sub">Anything else? Write to <a href="mailto:info@ligeronex.com">info@ligeronex.com</a>.</p>
+        </div>
+        <div class="faq">
+          <details open><summary>What is LigeroNex?</summary><p>LigeroNex builds practical AI products for organisations that want to make information clearer, work more intelligent and create better human experiences. Our philosophy is simple: Light. Intelligence. Beyond.</p></details>
+          <details><summary>What have you launched?</summary><p>HiveConnect, the first product from Hive Intelligence, our organisational intelligence suite. It helps people meet colleagues worth knowing, find help, learn from mentors and belong beyond their team. More products follow in the coming weeks. <a href="/products/hiveconnect/">Explore HiveConnect</a>.</p></details>
+          <details><summary>Who is LigeroNex building for?</summary><p>Organisations dealing with complex information, workflows and decisions, especially where better intelligence can improve how people work, collaborate and act.</p></details>
+          <details><summary>What makes LigeroNex different?</summary><p>We are product-led and problem-first: start with a meaningful organisational problem, apply the right intelligence, keep people in control and build something people can actually use.</p></details>
+          <details><summary>How will LigeroNex make money?</summary><p>Through a commercial model designed around the products and organisations we serve, with recurring software economics where appropriate.</p></details>
+          <details><summary>How do you think about responsible AI, privacy and security?</summary><p>Trust is part of the product. We design around human control, responsible use of AI, privacy-conscious information handling and security from the beginning.</p></details>
+          <details><summary>What is the long-term vision?</summary><p>A portfolio of practical AI products that becomes a trusted intelligence layer for modern organisations, helping people see more clearly, decide better and move beyond traditional ways of working.</p></details>
+          <details><summary>Are you looking for customers, partners or investors?</summary><p>Yes. We welcome thoughtful conversations with organisations, technology partners and investors who understand the opportunity in practical, human-centred AI. <a href="mailto:info@ligeronex.com?subject=LigeroNex%20conversation">Start a conversation</a>.</p></details>
+        </div>
+      </div>
+    </section>
 
-    <section class="faq" id="faq"><div class="container faq-shell"><div class="faq-intro reveal"><div class="eyebrow">QUESTIONS WORTH ASKING</div><h2>Before you invest, partner or build with us.</h2><p>We know the obvious questions are only the beginning. Here are the questions we expect from customers, partners, investors and people thinking seriously about what Ligeronex could become.</p><div class="faq-signal"><span class="faq-signal-dot"></span><span>18 December 2026 · Product reveal</span></div><div class="faq-principles"><span>Vision</span><span>Market</span><span>Product</span><span>Trust</span><span>Growth</span></div></div>
-      <div class="faq-list-wrap reveal reveal-delay">
-        <details class="faq-item" open><summary><span>01</span><b>What is Ligeronex?</b><i>+</i></summary><div class="faq-answer"><p>Ligeronex is building practical AI products for organisations that want to make information clearer, work more intelligent and create better human experiences. Our philosophy is simple: <strong>Light. Intelligence. Beyond.</strong></p></div></details>
-        <details class="faq-item"><summary><span>02</span><b>What problem is Ligeronex trying to solve?</b><i>+</i></summary><div class="faq-answer"><p>Organisations have more information and technology than ever, yet people still face fragmented systems, repetitive processes and disconnected experiences. We are focused on turning AI into useful products that reduce that friction.</p></div></details>
-        <details class="faq-item"><summary><span>03</span><b>What exactly are you launching?</b><i>+</i></summary><div class="faq-answer"><p>We are intentionally keeping the product details private ahead of the reveal. What we can share is the direction: practical AI, connected intelligence, human-centred experiences and measurable organisational value. The product portfolio will be revealed on <strong>18 December 2026</strong>.</p></div></details>
-        <details class="faq-item"><summary><span>04</span><b>Who is Ligeronex building for?</b><i>+</i></summary><div class="faq-answer"><p>Our focus is organisations dealing with complex information, workflows and decision-making. We are particularly interested in environments where better intelligence can improve how people work, collaborate and act.</p></div></details>
-        <details class="faq-item"><summary><span>05</span><b>What makes Ligeronex different from another AI company?</b><i>+</i></summary><div class="faq-answer"><p>We are not building AI for the sake of AI. Our approach is product-led and problem-first: start with a meaningful organisational problem, apply the right intelligence, keep humans in control and build something people can actually use.</p></div></details>
-        <details class="faq-item"><summary><span>06</span><b>How will Ligeronex make money?</b><i>+</i></summary><div class="faq-answer"><p>Our commercial model will be designed around the products and organisations we serve, with recurring software economics where appropriate. Pricing and commercial details will be shared as the products move closer to market.</p></div></details>
-        <details class="faq-item"><summary><span>07</span><b>Why is now the right time to build this company?</b><i>+</i></summary><div class="faq-answer"><p>AI capabilities are moving rapidly from experimentation into everyday business workflows. The opportunity is shifting from simply accessing models to designing reliable products around them — with context, governance, usability and measurable outcomes.</p></div></details>
-        <details class="faq-item"><summary><span>08</span><b>How do you think about responsible AI, privacy and security?</b><i>+</i></summary><div class="faq-answer"><p>Trust is part of the product. We are designing around human control, responsible use of AI, privacy-conscious information handling and security from the beginning rather than treating them as features added later.</p></div></details>
-        <details class="faq-item"><summary><span>09</span><b>What is the long-term vision?</b><i>+</i></summary><div class="faq-answer"><p>To build a portfolio of practical AI products that becomes a trusted intelligence layer for modern organisations — helping people see more clearly, decide better and move beyond traditional ways of working.</p></div></details>
-        <details class="faq-item"><summary><span>10</span><b>What evidence will investors be able to evaluate?</b><i>+</i></summary><div class="faq-answer"><p>As we approach launch, we will share the information appropriate to the stage of the company, including product direction, customer problem validation, commercial model, market opportunity and the indicators we use to measure progress.</p></div></details>
-        <details class="faq-item"><summary><span>11</span><b>What is the growth opportunity?</b><i>+</i></summary><div class="faq-answer"><p>We see an opportunity to build beyond a single AI application: a portfolio of focused products that can address recurring organisational needs while sharing a common philosophy, technology foundation and trust model.</p></div></details>
-        <details class="faq-item"><summary><span>12</span><b>Are you looking for customers, partners or investors?</b><i>+</i></summary><div class="faq-answer"><p>Yes — we are interested in thoughtful conversations with organisations, technology partners and investors who understand the opportunity in practical, human-centred AI. If the direction resonates with you, <a href="mailto:info@ligeronex.com?subject=Ligeronex%20Conversation">start a conversation</a>.</p></div></details>
-      </div></div></section>
+    <!-- Closing call to action -->
+    <section class="cta" aria-labelledby="cta-title">
+      <canvas class="net net-soft" aria-hidden="true"></canvas>
+      <div class="wrap cta-inner">
+        <p class="eyebrow">Let’s talk</p>
+        <h2 id="cta-title">Build what organisations need next, with us.</h2>
+        <p>Whether you are an organisation, a partner or an investor, we would like to hear from you.</p>
+        <div class="actions center">
+          <a class="btn btn-primary" href="mailto:info@ligeronex.com?subject=LigeroNex%20conversation">Start a conversation</a>
+          <a class="btn btn-ghost" href="/products/hiveconnect/">Explore HiveConnect</a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-grid"><div><strong>Ligeronex </strong><span>Light. Intelligence. Beyond.</span></div><div><span>Launching 18 December 2026 </span><a href="mailto:info@ligeronex.com">info@ligeronex.com</a></div></div></footer>
-  <script src="script.js"></script>
+  <footer class="footer">
+    <div class="wrap footer-cols">
+      <div class="footer-brand">
+        <span class="brand-word"><span class="ligero">LIGERO</span><span class="nex">NEX</span></span>
+        <span>Light. Intelligence. Beyond.</span>
+        <span class="muted">Practical AI products for the organisations of tomorrow.</span>
+      </div>
+      <nav aria-label="Company"><h3>Company</h3><a href="/#vision">Vision</a><a href="/#about">About us</a><a href="/#investors">Investors</a><a href="/#faq">FAQ</a></nav>
+      <nav aria-label="Products"><h3>Products</h3><a href="/#products">Hive Intelligence</a><a href="/products/hiveconnect/">HiveConnect</a></nav>
+      <div><h3>Contact</h3><a href="mailto:info@ligeronex.com">info@ligeronex.com</a></div>
+    </div>
+    <div class="wrap footer-base"><p>© <span class="year">2026</span> LigeroNex</p></div>
+  </footer>
+  <script src="/assets/site.js"></script>
 </body>
 </html>
