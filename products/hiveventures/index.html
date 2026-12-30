@@ -63,9 +63,12 @@
           <p class="hero-note"><span class="dot" aria-hidden="true"></span>HiveVentures is shown by LigeroNex in a guided demo.</p>
         </div>
         <div class="hero-visual">
-          <figure class="frame frame-tilt">
+          <figure class="frame frame-tilt frame-video">
             <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>HiveVentures</span></div>
-            <img src="/assets/hiveventures/agent.webp" width="1280" height="776" fetchpriority="high" alt="HiveVentures while its agent prepares a brief: it has looked through earlier ideas, open challenges, missing evidence and colleagues who offer to help, for a fictional idea." />
+            <video class="glimpse" muted loop playsinline preload="none" poster="/assets/hiveventures/hiveventures-glimpse-poster.webp" width="1280" height="776" aria-label="A short silent glimpse of HiveVentures: a fictional employee writes an idea, the AI agent prepares a brief step by step, they accept a suggestion and a first test, and submit the idea for review.">
+              <source src="/assets/hiveventures/hiveventures-glimpse.mp4" type="video/mp4" />
+            </video>
+            <button class="vid-toggle" type="button" aria-label="Pause video"><span class="ic-pause" aria-hidden="true"></span></button>
           </figure>
           <div class="float f-meet" aria-hidden="true"><b>Earlier ideas</b><span>What others learned</span></div>
           <div class="float f-help" aria-hidden="true"><b>Evidence</b><span>What is still missing</span></div>

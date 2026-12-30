@@ -63,9 +63,12 @@
           <p class="hero-note"><span class="dot" aria-hidden="true"></span>HiveRecord is shown by LigeroNex in a guided demo.</p>
         </div>
         <div class="hero-visual">
-          <figure class="frame frame-tilt">
+          <figure class="frame frame-tilt frame-video">
             <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>HiveRecord</span></div>
-            <img src="/assets/hiverecord/home.webp" width="1280" height="775" fetchpriority="high" alt="The HiveRecord home page of a fictional employee: a greeting, five pieces of open work with their deadlines, and goals marked done or on track." />
+            <video class="glimpse" muted loop playsinline preload="none" poster="/assets/hiverecord/hiverecord-glimpse-poster.webp" width="1280" height="776" aria-label="A short silent glimpse of HiveRecord: a pasted message becomes a task to check and save, then goals, learning, the year in review and the appraisal pack of a fictional employee.">
+              <source src="/assets/hiverecord/hiverecord-glimpse.mp4" type="video/mp4" />
+            </video>
+            <button class="vid-toggle" type="button" aria-label="Pause video"><span class="ic-pause" aria-hidden="true"></span></button>
           </figure>
           <div class="float f-meet" aria-hidden="true"><b>Tasks</b><span>From one message</span></div>
           <div class="float f-help" aria-hidden="true"><b>Hours</b><span>Logged as you go</span></div>
