@@ -256,7 +256,9 @@ p{margin:0 0 1em}
 .card-record{background:linear-gradient(160deg,#fff 0%,#fdf6ee 100%)}
 .card-ventures .tagline{color:#6236c9}
 .card-record .tagline{color:#8a5220}
-.c-ven{background:#6236c9}.c-rec{background:#8a5220}
+.card-nexgrid{background:linear-gradient(160deg,#fff 0%,#eefaf5 100%)}
+.card-nexgrid .tagline{color:#0d5a49}
+.c-ven{background:#6236c9}.c-rec{background:#8a5220}.c-grid{background:#0d5a49}
 
 /* Investors */
 .investors{background:radial-gradient(ellipse 80% 60% at 20% 0%,#0c3368 0%,var(--navy2) 45%,var(--navy) 100%)}
@@ -334,6 +336,12 @@ p{margin:0 0 1em}
 .theme-record .f-meet{top:-10%}
 .theme-record .tag{background:#8a5220}
 .theme-record .trust li{border-left-color:#8a5220}
+.theme-nexgrid .hero{background:radial-gradient(ellipse 80% 70% at 75% 30%,#0f5b4a 0%,#07332c 48%,#031a19 100%)}
+.theme-nexgrid .g1{background:rgba(47,199,160,.3)}.theme-nexgrid .g2{background:rgba(255,194,74,.14)}
+.theme-nexgrid .mission{background-image:linear-gradient(90deg,#0a4a3c,#0d6a55 45%,#0b5546)}
+.theme-nexgrid .tag{background:#0d5a49}
+.theme-nexgrid .trust li{border-left-color:#0d5a49}
+.ic-grid{background:linear-gradient(135deg,#0d5a49,#2fa883)}
 .ic-violet{background:linear-gradient(135deg,#6236c9,#a78bfa)}
 .ic-amber{background:linear-gradient(135deg,#8a5220,#d68a3c)}
 .frame-tall{max-width:470px;justify-self:center}
