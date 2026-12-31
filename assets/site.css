@@ -45,14 +45,12 @@ p{margin:0 0 1em}
 .btn-sm{padding:10px 16px;font-size:14px}
 
 /* Header */
-.site-header{position:sticky;top:0;z-index:50;background:rgba(3,20,46,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);transition:background .3s}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(3,20,46,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);transition:background .3s}
 .site-header.scrolled{background:rgba(3,20,46,.94)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:40px;height:40px;border-radius:10px;object-fit:cover}
-.brand-word{font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:.14em;font-size:17px}
-.brand-word .ligero{background:linear-gradient(180deg,#f2f6fb,#9fb0c6);-webkit-background-clip:text;background-clip:text;color:transparent}
-.brand-word .nex{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand img{width:40px;height:40px}
+.wordmark,.brand .wordmark{width:184px;height:auto;display:block}
 .nav-links{display:flex;align-items:center;gap:26px}
 .nav-links a{color:#c8d6ea;text-decoration:none;font-weight:500;font-size:15px;position:relative}
 .nav-links a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--cyan);transform:scaleX(0);transition:transform .3s var(--ease)}
@@ -198,8 +196,8 @@ p{margin:0 0 1em}
 .suite{border-radius:26px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);padding:30px}
 .suite+.suite{margin-top:26px}
 .suite-head{display:flex;align-items:center;gap:18px;margin-bottom:26px}
-.suite-mark{flex:none;display:grid;place-items:center;width:66px;height:66px;border-radius:18px;background:linear-gradient(140deg,var(--navy2),#0c3a7a);box-shadow:0 12px 30px rgba(6,30,66,.25)}
-.suite-mark img{width:48px;height:48px;border-radius:12px}
+.suite-mark{flex:none;width:66px;height:66px;border-radius:15px;box-shadow:0 12px 30px rgba(6,30,66,.25)}
+.suite-mark img{display:block;width:66px;height:66px}
 .suite-k{margin:0;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .suite-name{font-size:clamp(24px,2.6vw,30px);margin:2px 0 2px}
 .suite-desc{margin:0;color:var(--muted)}
