@@ -49,7 +49,7 @@ p{margin:0 0 1em}
 .site-header.scrolled{background:rgba(3,20,46,.94)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:40px;height:40px;border-radius:10px;object-fit:cover}
+.brand img{width:40px;height:40px}
 .brand-word{font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:.14em;font-size:17px}
 .brand-word .ligero{background:linear-gradient(180deg,#f2f6fb,#9fb0c6);-webkit-background-clip:text;background-clip:text;color:transparent}
 .brand-word .nex{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
